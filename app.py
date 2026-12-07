@@ -6,7 +6,7 @@ st.set_page_config(page_title="Life-OS", layout="wide")
 
 st.title("🧠 Life-OS Wellbeing Dashboard")   
 
-df = pd.read_csv("screentime.csv")
+df = pd.read_csv("screentime.csv") 
  
 dates = sorted(df["Date"].unique())   
 selected = st.sidebar.selectbox("Select Day", dates)    
