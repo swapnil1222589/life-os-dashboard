@@ -52,7 +52,7 @@ Daily Goal
 Actual Screen Time 
     ↓ 
 Goal Difference 
-    ↓
+    ↓ 
 Personal Insight
 ```
 
